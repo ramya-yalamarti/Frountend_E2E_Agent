@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+
+# Database
+*.db
+
+# Logs
+*.log
+
+# Playwright
+playwright-report/
+
+# Screenshots & Reports (generated at runtime)
+screenshots/
+reports/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug scripts
+debug_aws.py
+CRITICAL_REVIEW.md
