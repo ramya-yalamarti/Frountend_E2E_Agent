@@ -146,30 +146,6 @@ You can also use the helper actions from `app/services/test_actions.py` for comm
 
 ---
 
-## Pre-Built Test Targets
-
-### Krema Nut Company (krema.com) — 10 Tests
-| # | Test Case | Actions |
-|---|-----------|---------|
-| 1 | Add VIP 5 Pack Gift Box to Cart | Navigate to Gifts > Click product > Set qty to 2 > Add to cart > Verify in cart |
-| 2 | Search for Peanut Butter | Search > Click product > Verify "Add to cart" button |
-| 3 | Chocolate Product - Update Quantity | Search > Add to cart > Go to cart > Update quantity to 3 |
-| 4 | Browse Gift Collection | Navigate to Gifts > Verify 5+ products visible |
-| 5 | Add Multiple Products to Cart | Add two different products > Verify both in cart |
-| 6 | Remove Item from Cart | Add two items > Remove one from cart |
-| 7 | Navigate Homepage | Verify branding > Click through 3 nav links |
-| 8 | Product Page Details | Search product > Verify price and "Add to cart" |
-| 9 | Checkout Flow | Add to cart > Go to cart > Proceed to checkout |
-| 10 | Search No Results | Search gibberish > Then search real term > Verify results |
-
-### The Internet - Herokuapp (the-internet.herokuapp.com) — 22 Tests
-| Category | Tests |
-|----------|-------|
-| **Login (5)** | Page loads, valid login, invalid username, invalid password, login/logout flow |
-| **Navigation (6)** | Homepage heading, navigation links, checkboxes page, dropdown page, sub-page & back, broken images |
-| **Forms (5)** | Toggle checkboxes, dropdown selection, number input, key press detection, add/remove elements |
-| **Dynamic Content (6)** | Hover reveals, JS alert handling, JS confirm dialog, dynamic loading, dynamic controls, notification messages |
-
 ---
 
 ## API Reference
